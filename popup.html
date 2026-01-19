@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KMUTT Work Time Auto Fill</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      width: 280px;
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      background: #f5f5f5;
+    }
+    .header {
+      background: #e74c3c;
+      color: white;
+      padding: 12px 16px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+    .content { padding: 16px; }
+    .section-label {
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: #333;
+    }
+    .days-row {
+      display: flex;
+      gap: 4px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+    .day-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 36px;
+      height: 28px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      font-size: 11px;
+      cursor: pointer;
+      background: #f5f5f5;
+      color: #333;
+      transition: all 0.2s;
+    }
+    .day-btn.active { background: #e74c3c; color: white; border-color: #e74c3c; }
+    .day-btn.disabled { opacity: 0.5; cursor: not-allowed; }
+    .day-btn input { display: none; }
+    select:disabled { opacity: 0.5; cursor: not-allowed; background: #f5f5f5; }
+    .time-section { margin-bottom: 12px; }
+    .time-row {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+    select {
+      flex: 1;
+      padding: 6px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      font-size: 12px;
+      background: white;
+    }
+    select:focus { outline: none; border-color: #e74c3c; }
+    .to-label { font-size: 12px; }
+    button {
+      width: 100%;
+      padding: 10px;
+      background: #e74c3c;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 8px;
+    }
+    button:hover { background: #c0392b; }
+    button:disabled { background: #bdc3c7; cursor: not-allowed; }
+    #status {
+      margin-top: 10px;
+      font-size: 12px;
+      text-align: center;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">Work Time Auto Fill</div>
+  <div class="content" id="container"></div>
+  <script src="config.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "KMUTT Work Time Auto Fill",
+  "version": "1.0.0",
+  "description": "Auto-fill work time and type of duty for KMUTT timesheet",
+  "icons": {
+    "16": "images/icon-16.png",
+    "32": "images/icon-32.png",
+    "48": "images/icon-48.png",
+    "128": "images/icon-128.png"
+  },
+  "permissions": ["storage"],
+  "host_permissions": ["https://sinfo.kmutt.ac.th/NewAcis/secured/*", "http://sinfo.kmutt.ac.th/NewAcis/secured/*"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://sinfo.kmutt.ac.th/NewAcis/secured/*", "http://sinfo.kmutt.ac.th/NewAcis/secured/*"],
+      "js": ["config.js", "content.js"]
+    }
+  ]
+}
