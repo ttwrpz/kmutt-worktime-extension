@@ -199,8 +199,8 @@ function renderUI(container, settings, disabled) {
   const onSave = disabled ? () => {} : saveSettings;
 
   container.appendChild(createDaysSelector(settings, onSave, disabled));
-  container.appendChild(createTimeRow("Morning:", "morningStart", "morningEnd", CONFIG.timeOptions.morning, CONFIG.timeOptions.morning, settings.morningStart, settings.morningEnd, onSave, disabled));
-  container.appendChild(createTimeRow("Afternoon:", "afternoonStart", "afternoonEnd", CONFIG.timeOptions.afternoon, CONFIG.timeOptions.afternoon, settings.afternoonStart, settings.afternoonEnd, onSave, disabled));
+  container.appendChild(createTimeRow("Morning:", "morningStart", "morningEnd", CONFIG.timeOptions.morningStart, CONFIG.timeOptions.morningEnd, settings.morningStart, settings.morningEnd, onSave, disabled));
+  container.appendChild(createTimeRow("Afternoon:", "afternoonStart", "afternoonEnd", CONFIG.timeOptions.afternoonStart, CONFIG.timeOptions.afternoonEnd, settings.afternoonStart, settings.afternoonEnd, onSave, disabled));
 
   const dutySection = document.createElement("div");
   dutySection.className = "time-section";

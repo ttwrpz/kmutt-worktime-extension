@@ -1,7 +1,7 @@
 const CONFIG = {
   defaults: {
     morningStart: "16",
-    morningEnd: "19",
+    morningEnd: "18",
     afternoonStart: "27",
     afternoonEnd: "35",
     dutyType: "02",
@@ -9,13 +9,21 @@ const CONFIG = {
   },
 
   timeOptions: {
-    morning: Array.from({ length: 25 }, (_, i) => ({
+    morningStart: Array.from({ length: 25 }, (_, i) => ({
       value: String(i + 1),
       label: `${String(Math.floor(i / 2)).padStart(2, "0")}.${i % 2 === 0 ? "00" : "30"}`
     })),
-    afternoon: Array.from({ length: 24 }, (_, i) => ({
+    morningEnd: Array.from({ length: 25 }, (_, i) => ({
+      value: String(i + 1),
+      label: `${String(Math.floor((i + 1) / 2)).padStart(2, "0")}.${(i + 1) % 2 === 0 ? "00" : "30"}`
+    })),
+    afternoonStart: Array.from({ length: 24 }, (_, i) => ({
       value: String(i + 25),
       label: `${String(Math.floor((i + 24) / 2)).padStart(2, "0")}.${i % 2 === 0 ? "00" : "30"}`
+    })),
+    afternoonEnd: Array.from({ length: 24 }, (_, i) => ({
+      value: String(i + 25),
+      label: `${String(Math.floor((i + 25) / 2)).padStart(2, "0")}.${(i + 1) % 2 === 0 ? "00" : "30"}`
     }))
   },
 

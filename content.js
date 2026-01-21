@@ -162,8 +162,8 @@ function createFloatingPanel() {
     };
 
     content.appendChild(createDaysSelector(settings, saveSettings));
-    content.appendChild(createTimeRow("Morning:", "kmutt-morning-start", "kmutt-morning-end", CONFIG.timeOptions.morning, CONFIG.timeOptions.morning, settings.morningStart, settings.morningEnd, saveSettings));
-    content.appendChild(createTimeRow("Afternoon:", "kmutt-afternoon-start", "kmutt-afternoon-end", CONFIG.timeOptions.afternoon, CONFIG.timeOptions.afternoon, settings.afternoonStart, settings.afternoonEnd, saveSettings));
+    content.appendChild(createTimeRow("Morning:", "kmutt-morning-start", "kmutt-morning-end", CONFIG.timeOptions.morningStart, CONFIG.timeOptions.morningEnd, settings.morningStart, settings.morningEnd, saveSettings));
+    content.appendChild(createTimeRow("Afternoon:", "kmutt-afternoon-start", "kmutt-afternoon-end", CONFIG.timeOptions.afternoonStart, CONFIG.timeOptions.afternoonEnd, settings.afternoonStart, settings.afternoonEnd, saveSettings));
 
     const dutyLabel = document.createElement("div");
     dutyLabel.textContent = "Duty Type:";
